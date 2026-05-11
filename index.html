@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Control de Producción</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <h1>Control de Producción</h1>
+
+  <div class="formulario" id="form-inicio">
+    <label>Nombre del operario:</label>
+    <input type="text" id="operario" />
+
+    <label>Tipo de producto (A, B o C):</label>
+    <input type="text" id="producto" maxlength="1" />
+
+    <button onclick="iniciar()">Continuar</button>
+  </div>
+
+  <div id="form-dias" style="display:none;">
+    <div class="formulario">
+      <label id="label-dia">Piezas producidas el Día 1:</label>
+      <input type="number" id="piezas-dia" />
+      <br>
+      <button onclick="registrarDia()">Agregar día</button>
+      <button onclick="calcular()">Terminar y calcular</button>
+    </div>
+  </div>
+
+  <div id="resultados" style="display:none;"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
